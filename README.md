@@ -32,7 +32,7 @@
 
 ### About Me
 
-I am a final-year student in Applied Computer Science at **King Mongkut's University of Technology Thonburi (KMUTT)**. My work focuses on **machine learning and data engineering**, with projects in Thai text retrieval and financial forecasting.
+I am an Applied Computer Science student at **King Mongkut's University of Technology Thonburi (KMUTT)**. My work focuses on **machine learning and data engineering**, with projects in Thai text retrieval and financial forecasting.
 
 ---
 
