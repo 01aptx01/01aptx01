@@ -13,8 +13,8 @@
       <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     &nbsp;
-    <a href="https://www.canva.com/design/DAG8yrp6UVY/54PWV0bviigBqHvQy3pV8Q/view?utm_content=DAG8yrp6UVY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hfdb70cbcfa" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=canva&logoColor=white" alt="Portfolio" />
+    <a href="https://01aptx01.github.io/Portfolio-Website/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
     </a>
     &nbsp;
     <a href="https://github.com/01aptx01">
