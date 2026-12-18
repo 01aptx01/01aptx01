@@ -17,7 +17,7 @@
       <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
     </a>
     &nbsp;
-    <a href="https://github.com/01aptx01">
+    <a href="https://01aptx01.github.io/Portfolio-Website/#contact">
       <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-059669?style=for-the-badge&logo=target&logoColor=white" alt="Status" />
     </a>
   </p>
@@ -32,78 +32,26 @@
 
 ### About Me
 
-I am an Applied Computer Science student at **King Mongkut's University of Technology Thonburi (KMUTT)**. My work focuses on **machine learning and data engineering**, with projects in Thai text retrieval and financial forecasting.
+I am an Applied Computer Science student at **King Mongkut's University of Technology Thonburi (KMUTT)**. My work focuses on **machine learning and data engineering**, with projects in Thai text retrieval and financial forecasting. I am seeking an internship in Bangkok from **1 June to 15 December 2027**, and am open to on-site, hybrid, or remote work. I expect to graduate in 2028.
 
 ---
 
 ### Selected Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Thai Legal RAG</h4>
-      <p>The study compares four retrieval methods using the same collection of Thai legal provisions.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Search-4338CA?style=flat-square" alt="Search" />
-        <img src="https://img.shields.io/badge/Embeddings-0E7490?style=flat-square" alt="Embeddings" />
-      </p>
-      <a href="https://github.com/01aptx01/ThaiLegalRAG-Embedding-NLPLab">View repository &rarr;</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Restaurant Review Analysis</h4>
-      <p>A dashboard presents the results of an NLP study comparing XLM-RoBERTa with baseline models on Wongnai restaurant reviews.</p>
-      <p>
-        <img src="https://img.shields.io/badge/NLP-4338CA?style=flat-square" alt="NLP" />
-        <img src="https://img.shields.io/badge/XLM--RoBERTa-0E7490?style=flat-square" alt="XLM-RoBERTa" />
-      </p>
-      <a href="https://github.com/01aptx01/Restaurant-Reputation-Intelligence-System">View repository &rarr;</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Crop and Yield Models</h4>
-      <p>The API provides crop recommendations and yield estimates from classification and regression models.</p>
-      <p>
-        <img src="https://img.shields.io/badge/ML-4338CA?style=flat-square" alt="ML" />
-        <img src="https://img.shields.io/badge/Docker-0E7490?style=flat-square" alt="Docker" />
-      </p>
-      <a href="https://github.com/01aptx01/crop-recommendation-system-for-smart-farming">View repository &rarr;</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>ETF Volatility Pipeline</h4>
-      <p>The pipeline uses market data to forecast volatility for each asset and estimate risk across an ETF portfolio.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Data_Pipeline-4338CA?style=flat-square" alt="Data Pipeline" />
-        <img src="https://img.shields.io/badge/Forecasting-0E7490?style=flat-square" alt="Forecasting" />
-      </p>
-      <a href="https://github.com/01aptx01/datasci-and-dataen-project">View repository &rarr;</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Distributed Vending System</h4>
-      <p>A central server communicates with Raspberry Pi controllers over Socket.IO to manage vending machines remotely.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-4338CA?style=flat-square" alt="Python" />
-        <img src="https://img.shields.io/badge/Socket.IO-0E7490?style=flat-square" alt="Socket.IO" />
-      </p>
-      <a href="https://github.com/01aptx01/Capstone-Project">View repository &rarr;</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Async Task Queue</h4>
-      <p>A live dashboard tracks Redis queue activity as workers process background jobs during load tests.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Redis-4338CA?style=flat-square" alt="Redis" />
-        <img src="https://img.shields.io/badge/WebSocket-0E7490?style=flat-square" alt="WebSocket" />
-      </p>
-      <a href="https://github.com/01aptx01/practice-queue-and-container">View repository &rarr;</a>
-    </td>
-  </tr>
-</table>
+| Project | Focus | Description |
+| --- | --- | --- |
+| [Thai Legal Retrieval Benchmark](https://github.com/01aptx01/ThaiLegalRAG-Embedding-NLPLab) | AI & NLP | Compared four methods on 3,729 questions. BGE-M3 achieved 86.1% Recall@5 and TF-IDF achieved 69.2%. |
+| [ETF Volatility Pipeline](https://github.com/01aptx01/datasci-and-dataen-project) | Data Engineering | Validates daily market data, prepares features and replays volatility forecasts. The dashboard presents a saved snapshot. |
+| [Restaurant Review Analysis](https://github.com/01aptx01/Restaurant-Reputation-Intelligence-System) | AI & NLP | Compares XGBoost and XLM-RoBERTa on Thai restaurant reviews, with a dashboard to explore results. |
+| [Asynchronous Task Queue](https://github.com/01aptx01/practice-queue-and-container) | Backend | Uses Celery and Redis for background jobs, with Socket.IO queue monitoring. |
+| [Distributed Vending System](https://github.com/01aptx01/Capstone-Project) | Software Engineering | Connects a central server to Raspberry Pi controllers for vending machine monitoring. |
+| [Crop Recommendation and Yield Prediction](https://github.com/01aptx01/crop-recommendation-system-for-smart-farming/tree/try-another) | Machine Learning | A research prototype exploring crop recommendations and yield estimates. |
 
 ---
 
 ### Tech Stack
+
+Python, PyTorch, scikit-learn, SQL, PostgreSQL, pandas, TypeScript, Node.js, Docker, Redis, Celery, Flask, Git and Linux.
 
 <table width="100%">
   <tr>
