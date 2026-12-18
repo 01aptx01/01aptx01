@@ -1,11 +1,9 @@
 <div align="center">
 
-  <!-- Dynamic Vibrant Gradient Banner -->
   <a href="https://github.com/01aptx01">
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e1b4b,35:4338ca,70:6366f1,100:06b6d4&height=190&section=header&text=Teeranan%20Pakdeekhan&fontSize=40&fontColor=ffffff&animation=fadeIn&subtext=Software%20Engineer%20%E2%80%A2%20Applied%20Computer%20Science%20@%20KMUTT&subfontSize=16&subfontColor=a5f3fc" width="100%" alt="Teeranan Pakdeekhan Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e1b4b,35:4338ca,70:6366f1,100:06b6d4&height=190&section=header&text=Teeranan%20Pakdeekhan&fontSize=40&fontColor=ffffff&animation=fadeIn&subtext=AI%20%26%20Data%20Engineering&subfontSize=16&subfontColor=a5f3fc" width="100%" alt="Teeranan Pakdeekhan Banner" />
   </a>
 
-  <!-- High-Contrast Vibrant Action Badges -->
   <p align="center">
     <a href="https://www.linkedin.com/in/aptx01/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -16,7 +14,7 @@
     </a>
     &nbsp;
     <a href="https://www.canva.com/design/DAG8yrp6UVY/54PWV0bviigBqHvQy3pV8Q/view?utm_content=DAG8yrp6UVY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hfdb70cbcfa" target="_blank">
-      <img src="https://img.shields.io/badge/Interactive_Portfolio-7C3AED?style=for-the-badge&logo=canva&logoColor=white" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=canva&logoColor=white" alt="Portfolio" />
     </a>
     &nbsp;
     <a href="https://github.com/01aptx01">
@@ -25,180 +23,103 @@
   </p>
 
   <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Distributed+Systems+%26+Decoupled+Architectures;Containerized+Async+Task+Queues+%26+Workers;Applied+ML+%7C+Transformer+NLP+(XLM-RoBERTa);End-to-End+Test+Automation+%26+CI%2FCD+Pipelines" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Applied+AI+%26+Machine+Learning;Data+Engineering+%26+Analytics;Natural+Language+Processing" alt="Applied AI, machine learning, data engineering and natural language processing" />
   </p>
 
 </div>
 
 ---
 
-### Executive Summary
+### About Me
 
-Applied Computer Science senior at **King Mongkut's University of Technology Thonburi (KMUTT)** specializing in **backend systems architecture**, **containerized distributed workflows**, and **applied machine learning**. Experienced in architecting decoupled client-server platforms, event-driven background queues, and production-oriented NLP pipelines.
-
-* **Distributed Systems & Architecture**: Engineering decoupled agent-server topologies, asynchronous event queues (Docker, Redis), and real-time bidirectional telemetry (WebSockets).
-* **Machine Learning & Applied AI**: Designing end-to-end pipelines ranging from anomaly classification (NIDS) to fine-tuned Transformer architectures (XLM-RoBERTa).
-* **Engineering Standards & Reliability**: Implementing automated integration test suites (Selenium, Robot Framework) and standardized CI/CD workflows for reproducible delivery.
-* **Objective**: Targeting **Software Engineer** and **Backend Developer** positions focused on resilient architecture, distributed infrastructure, and high-performance services.
+I am a final-year student in Applied Computer Science at **King Mongkut's University of Technology Thonburi (KMUTT)**. My work focuses on **machine learning and data engineering**, with projects in Thai text retrieval and financial forecasting.
 
 ---
 
-### Selected Systems & Projects
+### Selected Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Decoupled Distributed Vending Platform</h4>
-      <p><em>IoT Fleet Infrastructure & Distributed Control</em></p>
-      <p>Scalable decoupled Agent-Server distributed architecture engineered for automated fleet management, telemetry dispatch, and resilient remote operation under high concurrency.</p>
+      <h4>Thai Legal RAG</h4>
+      <p>The study compares four retrieval methods using the same collection of Thai legal provisions.</p>
       <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/Distributed_Fleet-6366F1?style=for-the-badge" height="24" />
+        <img src="https://img.shields.io/badge/Search-4338CA?style=flat-square" alt="Search" />
+        <img src="https://img.shields.io/badge/Embeddings-0E7490?style=flat-square" alt="Embeddings" />
       </p>
-      <a href="https://github.com/01aptx01/Capstone-Project"><strong>View Repository & Specifications &rarr;</strong></a>
+      <a href="https://github.com/01aptx01/ThaiLegalRAG-Embedding-NLPLab">View repository &rarr;</a>
     </td>
     <td width="50%" valign="top">
-      <h4>Asynchronous Task Queue & Worker Engine</h4>
-      <p><em>Distributed Background Processing Engine</em></p>
-      <p>Containerized background job processing system featuring real-time WebSocket telemetry, concurrency throttling, failure recovery, and verifiable throughput under load.</p>
+      <h4>Restaurant Review Analysis</h4>
+      <p>A dashboard presents the results of an NLP study comparing XLM-RoBERTa with baseline models on Wongnai restaurant reviews.</p>
       <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/WebSockets-EC4899?style=for-the-badge&logo=socketdotio&logoColor=white" height="24" />
+        <img src="https://img.shields.io/badge/NLP-4338CA?style=flat-square" alt="NLP" />
+        <img src="https://img.shields.io/badge/XLM--RoBERTa-0E7490?style=flat-square" alt="XLM-RoBERTa" />
       </p>
-      <a href="https://github.com/01aptx01/practice-queue-and-container"><strong>View Repository & Specifications &rarr;</strong></a>
+      <a href="https://github.com/01aptx01/Restaurant-Reputation-Intelligence-System">View repository &rarr;</a>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
-      <h4>Restaurant Reputation Intelligence System</h4>
-      <p><em>NLP Analytics Pipeline & Decision Platform</em></p>
-      <p>End-to-end review intelligence platform benchmarking baseline statistical models against fine-tuned XLM-RoBERTa deep learning models, integrated with an analytical dashboard.</p>
+      <h4>Crop and Yield Models</h4>
+      <p>The API provides crop recommendations and yield estimates from classification and regression models.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/XLM--RoBERTa-FF6F00?style=for-the-badge&logo=huggingface&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/NLP_Pipeline-059669?style=for-the-badge" height="24" />
+        <img src="https://img.shields.io/badge/ML-4338CA?style=flat-square" alt="ML" />
+        <img src="https://img.shields.io/badge/Docker-0E7490?style=flat-square" alt="Docker" />
       </p>
-      <a href="https://github.com/01aptx01/Restaurant-Reputation-Intelligence-System"><strong>View Repository & Specifications &rarr;</strong></a>
+      <a href="https://github.com/01aptx01/crop-recommendation-system-for-smart-farming">View repository &rarr;</a>
     </td>
     <td width="50%" valign="top">
-      <h4>Network Intrusion Detection System (NIDS)</h4>
-      <p><em>Network Traffic Anomaly Classification</em></p>
-      <p>Machine learning classification engine for identifying malicious network patterns and anomalous packet flows, structured around reproducible data pipelines.</p>
+      <h4>ETF Volatility Pipeline</h4>
+      <p>The pipeline uses market data to forecast volatility for each asset and estimate risk across an ETF portfolio.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/Cybersecurity-E11D48?style=for-the-badge" height="24" />
+        <img src="https://img.shields.io/badge/Data_Pipeline-4338CA?style=flat-square" alt="Data Pipeline" />
+        <img src="https://img.shields.io/badge/Forecasting-0E7490?style=flat-square" alt="Forecasting" />
       </p>
-      <a href="https://github.com/01aptx01/Network-Intrusion-Detection-System"><strong>View Repository & Specifications &rarr;</strong></a>
+      <a href="https://github.com/01aptx01/datasci-and-dataen-project">View repository &rarr;</a>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
-      <h4>Automated Testing & QA Infrastructure</h4>
-      <p><em>Standardized Test Automation Framework</em></p>
-      <p>Enterprise-grade QA environment implementing modular Robot Framework suites, Selenium WebDriver automation, and standardized continuous testing practices.</p>
+      <h4>Distributed Vending System</h4>
+      <p>A central server communicates with Raspberry Pi controllers over Socket.IO to manage vending machines remotely.</p>
       <p>
-        <img src="https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/CI_Automation-0284C7?style=for-the-badge" height="24" />
+        <img src="https://img.shields.io/badge/Python-4338CA?style=flat-square" alt="Python" />
+        <img src="https://img.shields.io/badge/Socket.IO-0E7490?style=flat-square" alt="Socket.IO" />
       </p>
-      <a href="https://github.com/01aptx01/try-automated-testing"><strong>View Repository & Specifications &rarr;</strong></a>
+      <a href="https://github.com/01aptx01/Capstone-Project">View repository &rarr;</a>
     </td>
     <td width="50%" valign="top">
-      <h4>3D Algorithmic Simulation Laboratory</h4>
-      <p><em>WebGL Heuristic & Graph Traversal Visualizer</em></p>
-      <p>Zero-dependency 3D WebGL laboratory analyzing Knight's Tour problem heuristics, comparing Warnsdorff's algorithm with recursive backtracking under physical leap kinematics.</p>
+      <h4>Async Task Queue</h4>
+      <p>A live dashboard tracks Redis queue activity as workers process background jobs during load tests.</p>
       <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="24" />
-        <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" height="24" />
-        <img src="https://img.shields.io/badge/Algorithms-8B5CF6?style=for-the-badge" height="24" />
+        <img src="https://img.shields.io/badge/Redis-4338CA?style=flat-square" alt="Redis" />
+        <img src="https://img.shields.io/badge/WebSocket-0E7490?style=flat-square" alt="WebSocket" />
       </p>
-      <a href="https://github.com/01aptx01/algo-knights-tour"><strong>View Repository & Specifications &rarr;</strong></a>
+      <a href="https://github.com/01aptx01/practice-queue-and-container">View repository &rarr;</a>
     </td>
   </tr>
 </table>
 
 ---
 
-### Technical Competencies
+### Tech Stack
 
 <table width="100%">
-  <thead>
-    <tr>
-      <th align="left" width="28%">Domain</th>
-      <th align="left" width="72%">Technologies & Tooling</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <img src="https://img.shields.io/badge/Languages-4F46E5?style=flat-square" />
-      </td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=python,ts,js,java,c,cpp,html,css&theme=dark" alt="Languages" />
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <img src="https://img.shields.io/badge/Backend_%26_Systems-0891B2?style=flat-square" />
-      </td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,redis&theme=dark" alt="Backend" />
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <img src="https://img.shields.io/badge/AI_%26_Machine_Learning-D97706?style=flat-square" />
-      </td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" alt="Machine Learning" />
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <img src="https://img.shields.io/badge/DevOps_%26_Quality-059669?style=flat-square" />
-      </td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=docker,jenkins,git,github,postman,selenium,linux&theme=dark" alt="DevOps" />
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <img src="https://img.shields.io/badge/Frontend-DB2777?style=flat-square" />
-      </td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" alt="Frontend" />
-      </td>
-    </tr>
-  </tbody>
+  <tr>
+    <th align="left" width="30%">AI &amp; ML</th>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&amp;theme=dark" height="36" alt="PyTorch, scikit-learn, OpenCV" /></td>
+  </tr>
+  <tr>
+    <th align="left" width="30%">Data Engineering</th>
+    <td><img src="https://skillicons.dev/icons?i=python,postgres,mysql,mongodb,redis&amp;theme=dark" height="36" alt="Python, PostgreSQL, MySQL, MongoDB, Redis" /></td>
+  </tr>
+  <tr>
+    <th align="left" width="30%">Backend</th>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,nodejs,express&amp;theme=dark" height="36" alt="TypeScript, JavaScript, Node.js, Express" /></td>
+  </tr>
+  <tr>
+    <th align="left" width="30%">DevOps &amp; Testing</th>
+    <td><img src="https://skillicons.dev/icons?i=docker,jenkins,git,linux,postman,selenium&amp;theme=dark" height="36" alt="Docker, Jenkins, Git, Linux, Postman, Selenium" /></td>
+  </tr>
 </table>
-
----
-
-### Professional Inquiries & Contact
-
-Open to discussing software engineering roles, backend infrastructure opportunities, and collaborative technical initiatives.
-
-<div align="center">
-  <a href="mailto:teerananpakdeekhan@gmail.com">
-    <img src="https://img.shields.io/badge/Direct_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Direct Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/aptx01/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.canva.com/design/DAG8yrp6UVY/54PWV0bviigBqHvQy3pV8Q/view?utm_content=DAG8yrp6UVY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hfdb70cbcfa" target="_blank">
-    <img src="https://img.shields.io/badge/Curriculum_Vitae-7C3AED?style=for-the-badge&logo=canva&logoColor=white" alt="Curriculum Vitae" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <sub>Teeranan Pakdeekhan &bull; King Mongkut's University of Technology Thonburi (KMUTT)</sub>
-</div>
