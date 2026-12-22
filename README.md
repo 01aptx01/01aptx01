@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://github.com/01aptx01">
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e1b4b,35:4338ca,70:6366f1,100:06b6d4&height=190&section=header&text=Teeranan%20Pakdeekhan&fontSize=40&fontColor=ffffff&animation=fadeIn&subtext=AI%20%26%20Data%20Engineering&subfontSize=16&subfontColor=a5f3fc" width="100%" alt="Teeranan Pakdeekhan Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e1b4b,35:4338ca,70:6366f1,100:06b6d4&height=190&section=header&text=Teeranan%20Pakdeekhan&fontSize=40&fontColor=ffffff&animation=fadeIn&subtext=AI%2FML%20Engineer%20%26%20MLOps&subfontSize=16&subfontColor=a5f3fc" width="100%" alt="Teeranan Pakdeekhan Banner" />
   </a>
 
   <p align="center">
@@ -23,7 +23,7 @@
   </p>
 
   <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Applied+AI+%26+Machine+Learning;Data+Engineering+%26+Analytics;Natural+Language+Processing" alt="Applied AI, machine learning, data engineering and natural language processing" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=AI%2FML+Engineering+%26+MLOps;Reproducible+ML+Pipelines+%26+Drift+Monitoring;Thai+NLP+%26+Retrieval+Benchmarks+(RAG)" alt="AI/ML Engineering and MLOps, Reproducible ML Pipelines and Drift Monitoring, Thai NLP and Retrieval Benchmarks (RAG)" />
   </p>
 
 </div>
@@ -32,7 +32,7 @@
 
 ### About Me
 
-I am an Applied Computer Science student at **King Mongkut's University of Technology Thonburi (KMUTT)**. My work focuses on **machine learning and data engineering**, with projects in Thai text retrieval and financial forecasting. I am seeking an internship in Bangkok from **1 June to 15 December 2027**, and am open to on-site, hybrid, or remote work. I expect to graduate in 2028.
+I am an Applied Computer Science student at **King Mongkut's University of Technology Thonburi (KMUTT)** focusing on **AI/ML engineering and MLOps**. My work covers reproducible ML pipelines with data contracts and drift monitoring, Thai NLP and retrieval benchmarks (RAG), and containerized model serving with asynchronous workers. I am seeking an internship in Bangkok from **1 June to 15 December 2027** (on-site, hybrid, or remote) and expect to graduate in 2028.
 
 ---
 
@@ -40,34 +40,34 @@ I am an Applied Computer Science student at **King Mongkut's University of Techn
 
 | Project | Focus | Description |
 | --- | --- | --- |
-| [Thai Legal Retrieval Benchmark](https://github.com/01aptx01/ThaiLegalRAG-Embedding-NLPLab) | AI & NLP | Compared four methods on 3,729 questions. BGE-M3 achieved 86.1% Recall@5 and TF-IDF achieved 69.2%. |
-| [ETF Volatility Pipeline](https://github.com/01aptx01/datasci-and-dataen-project) | Data Engineering | Validates daily market data, prepares features and replays volatility forecasts. The dashboard presents a saved snapshot. |
-| [Restaurant Review Analysis](https://github.com/01aptx01/Restaurant-Reputation-Intelligence-System) | AI & NLP | Compares XGBoost and XLM-RoBERTa on Thai restaurant reviews, with a dashboard to explore results. |
-| [Asynchronous Task Queue](https://github.com/01aptx01/practice-queue-and-container) | Backend | Uses Celery and Redis for background jobs, with Socket.IO queue monitoring. |
-| [Distributed Vending System](https://github.com/01aptx01/Capstone-Project) | Software Engineering | Connects a central server to Raspberry Pi controllers for vending machine monitoring. |
-| [Crop Recommendation and Yield Prediction](https://github.com/01aptx01/crop-recommendation-system-for-smart-farming/tree/try-another) | Machine Learning | A research prototype exploring crop recommendations and yield estimates. |
+| [ETF Volatility Pipeline](https://github.com/01aptx01/datasci-and-dataen-project) | MLOps & Data | End-to-end daily batch pipeline for SPY, IEF, and GLD with data contracts, point-in-time features, historical replay, ADWIN drift policy, and checksum-verified snapshots. |
+| [Thai Legal Retrieval Benchmark](https://github.com/01aptx01/ThaiLegalRAG-Embedding-NLPLab) | AI & RAG | Benchmarked four retrieval methods on 3,729 Thai legal questions — BGE-M3 reached 86.1% Recall@5 (MRR 0.741) vs. TF-IDF 69.2%, with citation verification. |
+| [Restaurant Review Analysis](https://github.com/01aptx01/Restaurant-Reputation-Intelligence-System) | Thai NLP | End-to-end sentiment and rating-discrepancy pipeline on Wongnai reviews comparing XGBoost and fine-tuned XLM-RoBERTa (PyTorch, Optuna) with a GIS dashboard. |
+| [Crop Recommendation & Yield Prediction](https://github.com/01aptx01/crop-recommendation-system-for-smart-farming/tree/try-another) | Applied ML | Two-stage smart farming prototype with data-contract validation, XGBoost/Optuna/SHAP experiments, and a FastAPI inference service. |
+| [Asynchronous Task Queue](https://github.com/01aptx01/practice-queue-and-container) | MLOps Infra | Containerized Flask, Celery, and Redis worker system with Socket.IO telemetry, Flower monitoring, multi-stage Docker builds, and Locust load testing. |
+| [Distributed Vending System](https://github.com/01aptx01/Capstone-Project) | Distributed Systems | Containerized Flask/Socket.IO server coordinating Raspberry Pi hardware agents with Next.js interfaces and MySQL inventory. |
 
 ---
 
 ### Tech Stack
 
-Python, PyTorch, scikit-learn, SQL, PostgreSQL, pandas, TypeScript, Node.js, Docker, Redis, Celery, Flask, Git and Linux.
+Python, PyTorch, scikit-learn, XGBoost, Optuna, FastAPI, Docker, Celery, Redis, Locust, GitHub Actions, Jenkins, SQL, PostgreSQL, pandas, TypeScript, Next.js, Flask, Git, and Linux.
 
 <table width="100%">
   <tr>
     <th align="left" width="30%">AI &amp; ML</th>
-    <td><img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&amp;theme=dark" height="36" alt="PyTorch, scikit-learn, OpenCV" /></td>
+    <td><img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv&amp;theme=dark" height="36" alt="Python, PyTorch, scikit-learn, OpenCV" /></td>
   </tr>
   <tr>
-    <th align="left" width="30%">Data Engineering</th>
-    <td><img src="https://skillicons.dev/icons?i=python,postgres,mysql,mongodb,redis&amp;theme=dark" height="36" alt="Python, PostgreSQL, MySQL, MongoDB, Redis" /></td>
+    <th align="left" width="30%">MLOps &amp; Serving</th>
+    <td><img src="https://skillicons.dev/icons?i=docker,fastapi,flask,redis,jenkins,githubactions&amp;theme=dark" height="36" alt="Docker, FastAPI, Flask, Redis, Jenkins, GitHub Actions" /></td>
   </tr>
   <tr>
-    <th align="left" width="30%">Backend</th>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,nodejs,express&amp;theme=dark" height="36" alt="TypeScript, JavaScript, Node.js, Express" /></td>
+    <th align="left" width="30%">Data &amp; Systems</th>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,linux,git&amp;theme=dark" height="36" alt="PostgreSQL, MySQL, MongoDB, Linux, Git" /></td>
   </tr>
   <tr>
-    <th align="left" width="30%">DevOps &amp; Testing</th>
-    <td><img src="https://skillicons.dev/icons?i=docker,jenkins,git,linux,postman,selenium&amp;theme=dark" height="36" alt="Docker, Jenkins, Git, Linux, Postman, Selenium" /></td>
+    <th align="left" width="30%">Backend &amp; Web</th>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nextjs&amp;theme=dark" height="36" alt="TypeScript, JavaScript, Node.js, Express, Next.js" /></td>
   </tr>
 </table>
