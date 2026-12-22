@@ -41,7 +41,7 @@ I am an Applied Computer Science student at **King Mongkut's University of Techn
 | Project | Focus | Description |
 | --- | --- | --- |
 | [ETF Volatility Pipeline](https://github.com/01aptx01/datasci-and-dataen-project) | MLOps & Data | End-to-end daily batch pipeline for SPY, IEF, and GLD with data contracts, point-in-time features, historical replay, ADWIN drift policy, and checksum-verified snapshots. |
-| [Thai Legal Retrieval Benchmark](https://github.com/01aptx01/ThaiLegalRAG-Embedding-NLPLab) | AI & RAG | Benchmarked four retrieval methods on 3,729 Thai legal questions — BGE-M3 reached 86.1% Recall@5 (MRR 0.741) vs. TF-IDF 69.2%, with citation verification. |
+| [Thai Legal Retrieval Benchmark](https://github.com/01aptx01/ThaiLegalRAG-Embedding-NLPLab) | AI & RAG | Retrieval benchmark comparing four methods on 3,729 Thai legal questions — BGE-M3 reached 86.1% Recall@5 (MRR 0.741) vs. TF-IDF 69.2%, with citation verification. |
 | [Restaurant Review Analysis](https://github.com/01aptx01/Restaurant-Reputation-Intelligence-System) | Thai NLP | End-to-end sentiment and rating-discrepancy pipeline on Wongnai reviews comparing XGBoost and fine-tuned XLM-RoBERTa (PyTorch, Optuna) with a GIS dashboard. |
 | [Crop Recommendation & Yield Prediction](https://github.com/01aptx01/crop-recommendation-system-for-smart-farming/tree/try-another) | Applied ML | Two-stage smart farming prototype with data-contract validation, XGBoost/Optuna/SHAP experiments, and a FastAPI inference service. |
 | [Asynchronous Task Queue](https://github.com/01aptx01/practice-queue-and-container) | MLOps Infra | Containerized Flask, Celery, and Redis worker system with Socket.IO telemetry, Flower monitoring, multi-stage Docker builds, and Locust load testing. |
@@ -51,7 +51,7 @@ I am an Applied Computer Science student at **King Mongkut's University of Techn
 
 ### Tech Stack
 
-Python, PyTorch, scikit-learn, XGBoost, Optuna, FastAPI, Docker, Celery, Redis, Locust, GitHub Actions, Jenkins, SQL, PostgreSQL, pandas, TypeScript, Next.js, Flask, Git, and Linux.
+Python, PyTorch, scikit-learn, XGBoost, Optuna, FastAPI, Docker, Celery, Redis, Locust, GitHub Actions, SQL, PostgreSQL, pandas, TypeScript, Next.js, Flask, Git, and Linux.
 
 <table width="100%">
   <tr>
@@ -60,7 +60,7 @@ Python, PyTorch, scikit-learn, XGBoost, Optuna, FastAPI, Docker, Celery, Redis, 
   </tr>
   <tr>
     <th align="left" width="30%">MLOps &amp; Serving</th>
-    <td><img src="https://skillicons.dev/icons?i=docker,fastapi,flask,redis,jenkins,githubactions&amp;theme=dark" height="36" alt="Docker, FastAPI, Flask, Redis, Jenkins, GitHub Actions" /></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,fastapi,flask,redis,githubactions&amp;theme=dark" height="36" alt="Docker, FastAPI, Flask, Redis, GitHub Actions" /></td>
   </tr>
   <tr>
     <th align="left" width="30%">Data &amp; Systems</th>
